@@ -1,0 +1,4 @@
+# Minestrone
+* carote
+* cipolle
+* patate
